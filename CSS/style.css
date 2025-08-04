@@ -1,0 +1,284 @@
+/* resetting css */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* styling navbar */
+
+.nav-bar{
+    width: 100%;
+    z-index: 999;
+
+}
+
+.contain-nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+
+}
+
+.contain-nav input[type=text]{
+    width: 45%;
+    height: 40px;
+    border: none;
+    padding: 15px 15px;
+    outline: none;
+    box-shadow: 1px 1px 1px 1px rgb(175, 170,170);
+    border-radius: 3px;
+}
+label{
+    padding: 10px;
+}
+label:hover{
+
+    border-radius: 5px;
+    background-color: #a3a2a2;
+}
+.ai{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+.ai a{
+    text-decoration: none;
+    color: black;
+}
+
+/* styling home section */
+.home{
+    text-align: center;
+    padding-top: 20px;
+}
+.home h2{
+    font-size: 35px;
+}
+
+.duck{
+    display: flex;
+    justify-content: center;
+    margin-top: 35px;
+}
+
+.dugo{
+    background-color: #fff;
+    margin-left: 20px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 3px 3px rgb(223, 218,218);
+
+}
+
+.duck button{
+    width: 230px;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-weight: 600;
+
+
+}
+.ten{
+    padding-top: 50px;
+}
+.more{
+    padding-top: 65px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* information section */
+.browser{
+    text-align: center;
+    background-color: beige;
+    margin-top: 70px;
+    padding-bottom: 40px;
+
+}
+.top{
+    padding-top: 20px;
+}
+.browser h2{
+    padding-top: 60px;
+    font-size: 45px;
+}
+
+.btn{
+    padding-top: 30px;
+}
+.btn button{
+    width: 355px;
+    height: 45px;
+    border: none;
+    font-weight: 600;
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+}
+.btn button:hover{
+    background-color: rgb(101, 101, 207);
+}
+
+/* desktop & mobile browser */
+.desktop{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 65%;
+    height: 170px;
+    background-color: #fff;
+    box-shadow: 6px 6px 6px 6px rgb(223, 218,218);
+    gap: 10rem;
+    margin-left: 200px;
+    margin-top: 60px;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 15px;
+
+}
+.exten{
+    display: flex;
+    flex-direction: column;
+
+}
+.exten h3{
+    font-size: 18px;
+}
+.mobile{
+    display: flex;
+    gap: 2rem;
+    margin-top: 30px;
+    font-weight: 600;
+    cursor: pointer;
+}
+/* search web */
+.tool{
+    text-align: center;
+    margin-top: 60px;
+}
+
+/* protection & privacy */
+
+.protect{
+    display: flex;
+    justify-content: center;
+    padding-top: 80px;
+    padding-bottom: 60px;
+    background-color: rgb(139, 134,212, 0.096);
+}
+.privacy{
+    text-align: center;
+    width: 310px;
+    height: 230px;
+    background-color: #fff;
+    margin-left: 25px;
+    padding: 25px;
+    border-radius: 30px;
+    box-shadow: 3px 3px 3px 3px rgb(223, 218,218);
+    cursor: pointer;
+
+
+}
+.privacy h3{
+    font-size: 30px;
+}
+.privacy p{
+    padding-top: 10px;
+}
+.privacy:hover{
+    box-shadow: 5px 10px 10px 10px rgb(199, 196, 196);
+}
+/* DuckGoDuckGo Compares */
+
+.compare{
+    text-align: center;
+    padding-top: 70px;
+    padding-bottom: 30px;
+    background-color: rgba(139, 134, 212, 0.096);
+}
+.compare h2{
+    font-size: 40px;
+}
+.chrome{
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    padding-top: 35px;
+    cursor: pointer;
+    font-size: 15px;
+}
+.rome{
+    background-color: black;
+    color: white;
+    padding: 8px;
+    width: 80px;
+    height: 35px;
+    border-radius: 25px;
+}
+.age{
+    background-color: #e7e4e4;
+    padding: 8px;
+    width: 80px;
+    height: 35px;
+    border-radius: 25px;
+}
+.age:hover{
+    background-color: #d6d4d4;
+}
+
+/* Data protection */
+.data{
+    text-align: center;
+    padding-top: 200px;
+    padding-bottom: 20px;
+}
+.data h2,h3{
+    font-size: 40px;
+    font-weight: 900;
+}
+.able{
+    padding-top: 50px;
+}
+.able h2{
+    font-size: 15px;
+    font-weight: 400;
+}
+.available{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+    gap: 1rem;
+}
+.job{
+    display: flex;
+    align-items: center;
+    background-color: #e7e4e4;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.job p{
+    margin-left: 7px;
+    font-weight: bolder;
+}
+.job:hover{
+    background-color: #d6d4d4;
+}
+
+
+
+
+
+
+
